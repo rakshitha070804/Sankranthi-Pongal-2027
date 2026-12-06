@@ -1,0 +1,500 @@
+{
+    "festival_name": "Sankranthi/Pongal",
+    "analysis_period": {
+        "historical_data": "Available previous years",
+        "latest_information": "4 December 2026",
+        "festival_forecast": "January 2027"
+    },
+    "states": [
+        {
+            "state": "Andhra Pradesh",
+            "business_regions": [],
+            "relevant_websites": [],
+            "cultural_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "Insufficient verified specific cultural observational evidence in retrieved records.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "harvesting_sentiment": {
+                "sentiment": "Neutral",
+                "reason": "Retrieved records only confirm the existence of the Department of Agriculture, Government of Andhra Pradesh, without specific crop harvest metrics for January 2027.",
+                "supporting_evidence": "Agriculture Department Government of Andhra Pradesh registry entry.",
+                "source_organisation": "Government of Andhra Pradesh",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Verified"
+            },
+            "retail_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No retrieved retail data or statistics available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "textile_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No textile market data available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "tourism_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No tourism data available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "business_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No general business activity metrics available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "verified_facts": [
+                {
+                    "claim": "Agriculture Department operates under the Government of Andhra Pradesh.",
+                    "source_organisation": "Government of Andhra Pradesh",
+                    "source_url": "Not Available",
+                    "publication_date": "Not Available",
+                    "data_year": "Not Available",
+                    "verification_status": "Verified",
+                    "evidence_summary": "Retrieved basic directory text confirming the department's existence.",
+                    "correction_or_limitation": "No granular district or crop production numbers available."
+                }
+            ],
+            "forecasts": [],
+            "confidence_score": {
+                "source_reliability_score": 10,
+                "data_freshness_score": 0,
+                "independent_source_agreement_score": 0,
+                "evidence_completeness_score": 5,
+                "total_score": 15,
+                "scoring_explanation": "Only baseline government department existence is verified; no specific metrics or forecasts are available."
+            },
+            "data_limitations": [
+                "Lack of detailed district-level agricultural output reports for 2027.",
+                "Absence of retail, tourism, and economic indicator data in retrieved sources."
+            ],
+            "overall_summary": "Data for Andhra Pradesh is restricted to the presence of the state agriculture department. No specific quantitative or qualitative forecasting data for retail, tourism, or harvesting sentiment in January 2027 can be verified."
+        },
+        {
+            "state": "Telangana",
+            "business_regions": [],
+            "relevant_websites": [],
+            "cultural_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No specific cultural tradition details present in the source files.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "harvesting_sentiment": {
+                "sentiment": "Neutral",
+                "reason": "Department of Agriculture notifications mention misbranded pesticides up to 28-11-2026, indicating active regulatory oversight but lacking broad harvest yield projections.",
+                "supporting_evidence": "Misbranded Pesticides notifications dated 28-11-2026, 23-11-2026, 11-11-2026, 10-10-2026.",
+                "source_organisation": "Department of Agriculture, Telangana",
+                "source_url": "Not Available",
+                "publication_date": "28-11-2026",
+                "data_year": "2026",
+                "verification_status": "Verified"
+            },
+            "retail_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No retail data available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "textile_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No textile sentiment data available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "tourism_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No tourism metrics available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "business_sentiment": {
+                "sentiment": "Neutral",
+                "reason": "Regulatory actions regarding misbranded pesticides show active administrative controls, but broader business sentiment is not documented.",
+                "supporting_evidence": "Department of Agriculture notifications on misbranded pesticides.",
+                "source_organisation": "Department of Agriculture, Telangana",
+                "source_url": "Not Available",
+                "publication_date": "28-11-2026",
+                "data_year": "2026",
+                "verification_status": "Verified"
+            },
+            "verified_facts": [
+                {
+                    "claim": "Department of Agriculture, Telangana, issued notifications regarding misbranded pesticides on 28-11-2026, 23-11-2026, 11.11.2026, and 10-11-2026.",
+                    "source_organisation": "Department of Agriculture, Telangana",
+                    "source_url": "Not Available",
+                    "publication_date": "28-11-2026",
+                    "data_year": "2026",
+                    "verification_status": "Verified",
+                    "evidence_summary": "Retrieved web text lists official notices on misbranded pesticides up to November 2026.",
+                    "correction_or_limitation": "Does not contain festival-specific economic forecasts or retail data."
+                }
+            ],
+            "forecasts": [],
+            "confidence_score": {
+                "source_reliability_score": 25,
+                "data_freshness_score": 15,
+                "independent_source_agreement_score": 0,
+                "evidence_completeness_score": 5,
+                "total_score": 45,
+                "scoring_explanation": "Official agricultural department notifications are verified up to late November 2026, but economic and retail context is missing."
+            },
+            "data_limitations": [
+                "Lack of festival specific retail or tourism data.",
+                "Absence of comprehensive crop yield metrics for January 2027."
+            ],
+            "overall_summary": "Telangana's available evidence is limited to administrative regulatory notices regarding pesticides issued by the Department of Agriculture through late November 2026. General retail, cultural, and tourism forecasts for January 2027 are unavailable."
+        },
+        {
+            "state": "Tamil Nadu",
+            "business_regions": [],
+            "relevant_websites": [],
+            "cultural_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No descriptive cultural tradition data is provided in the market price source text.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "harvesting_sentiment": {
+                "sentiment": "Neutral",
+                "reason": "Department of Agricultural Marketing & Agri Business provides current daily commodity pricing structures across multiple districts and markets (Uzhavar Santhai), showing active vegetable and crop commerce.",
+                "supporting_evidence": "Department of Agricultural Marketing & Agri Business commodity price feed dated 06-Dec-2026.",
+                "source_organisation": "Department of Agricultural Marketing & Agri Business, Tamil Nadu",
+                "source_url": "Not Available",
+                "publication_date": "06-Dec-2026",
+                "data_year": "2026",
+                "verification_status": "Verified"
+            },
+            "retail_sentiment": {
+                "sentiment": "Neutral",
+                "reason": "Active daily Uzhavar Santhai market price listings across districts like Ariyalur, Chengalpattu, Coimbatore, Madurai, Tiruchirapalli, etc., indicate steady localized produce retail mechanisms.",
+                "supporting_evidence": "Uzhavar Santhai Price Rs/Kg listings for vegetables, fruits, sugarcane, and paddy.",
+                "source_organisation": "Department of Agricultural Marketing & Agri Business, Tamil Nadu",
+                "source_url": "Not Available",
+                "publication_date": "06-Dec-2026",
+                "data_year": "2026",
+                "verification_status": "Verified"
+            },
+            "textile_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No textile market sentiment metrics available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "tourism_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No tourism statistics available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "business_sentiment": {
+                "sentiment": "Neutral",
+                "reason": "Commodity price tracking (including Sugarcane, Paddy-OTHER, and diverse produce) is operational as of 06-Dec-2026.",
+                "supporting_evidence": "Commodity Price feed 06-Dec-2026.",
+                "source_organisation": "Department of Agricultural Marketing & Agri Business, Tamil Nadu",
+                "source_url": "Not Available",
+                "publication_date": "06-Dec-2026",
+                "data_year": "2026",
+                "verification_status": "Verified"
+            },
+            "verified_facts": [
+                {
+                    "claim": "Department of Agricultural Marketing & Agri Business tracks commodity and Uzhavar Santhai prices across multiple districts including Ariyalur, Chengalpattu, Coimbatore, Madurai, Tiruchirapalli, and others.",
+                    "source_organisation": "Department of Agricultural Marketing & Agri Business, Tamil Nadu",
+                    "source_url": "Not Available",
+                    "publication_date": "06-Dec-2026",
+                    "data_year": "2026",
+                    "verification_status": "Verified",
+                    "evidence_summary": "Retrieved price ticker and district selection metadata active as of 06-Dec-2026.",
+                    "correction_or_limitation": "Paddy-OTHER listed with Max Price 0, Min Price 0 on 06-Dec-2026; granular festive turnover metrics not provided."
+                }
+            ],
+            "forecasts": [],
+            "confidence_score": {
+                "source_reliability_score": 35,
+                "data_freshness_score": 25,
+                "independent_source_agreement_score": 0,
+                "evidence_completeness_score": 10,
+                "total_score": 70,
+                "scoring_explanation": "High freshness and source detail regarding daily agricultural marketing prices up to December 2026, though forward-looking economic forecasts for Pongal 2027 are unverified."
+            },
+            "data_limitations": [
+                "Absence of specific retail sales forecasts or festival tourist arrival statistics for January 2027.",
+                "Raw commodity ticker data shows baseline zero values for certain items on specific dates."
+            ],
+            "overall_summary": "Tamil Nadu's evidence base includes active daily agricultural market and Uzhavar Santhai pricing structures managed by the Department of Agricultural Marketing & Agri Business as of December 2026. While agricultural trade infrastructure is operational, explicit retail or festival business forecasts for January 2027 remain unverified."
+        },
+        {
+            "state": "Kerala",
+            "business_regions": [],
+            "relevant_websites": [],
+            "cultural_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "Retrieved records focus on agricultural welfare schemes, base pricing, crop insurance, and pension guidelines rather than cultural festival sentiment.",
+                "supporting_evidence": "Karshika Keralam portal records.",
+                "source_organisation": "Department of Agriculture, Kerala",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Verified"
+            },
+            "harvesting_sentiment": {
+                "sentiment": "Neutral",
+                "reason": "Comprehensive base price schemes, crop insurance frameworks, natural calamity relief compensation guidelines (GO MS 6/2023/DMD, GO(Rt) No.304/2025/DMD), and KSWIFT licensing portals are active for farmers.",
+                "supporting_evidence": "Karshika Keralam database rules for Base Price, Crop Insurance, and Natural Calamity relief.",
+                "source_organisation": "Department of Agriculture, Kerala",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "2025",
+                "verification_status": "Verified"
+            },
+            "retail_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No retail market sentiment data available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "textile_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No textile data available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "tourism_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No tourism data available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "business_sentiment": {
+                "sentiment": "Neutral",
+                "reason": "KSWIFT portal provides digital clearance for fertilizer, pesticide manufacturing, wholesale, and retail licensing, indicating structured regulatory business operations.",
+                "supporting_evidence": "KSWIFT Kerala Single Window Interface documentation on Karshika Keralam.",
+                "source_organisation": "Department of Agriculture, Kerala",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Verified"
+            },
+            "verified_facts": [
+                {
+                    "claim": "Kerala Department of Agriculture maintains digital welfare, base price schemes (such as Farm Fresh Fruits and Vegetables Base Price), crop insurance rules, and KSWIFT licensing for fertilizer and pesticide trade.",
+                    "source_organisation": "Department of Agriculture, Kerala",
+                    "source_url": "Not Available",
+                    "publication_date": "Not Available",
+                    "data_year": "2025",
+                    "verification_status": "Verified",
+                    "evidence_summary": "Retrieved Karshika Keralam administrative pages detailing base pricing, farmer pensions (1600 INR/month as per 2021 order), and natural calamity relief rates.",
+                    "correction_or_limitation": "Portal content details administrative guidelines rather than January 2027 festival economic forecasts."
+                }
+            ],
+            "forecasts": [],
+            "confidence_score": {
+                "source_reliability_score": 35,
+                "data_freshness_score": 10,
+                "independent_source_agreement_score": 0,
+                "evidence_completeness_score": 10,
+                "total_score": 55,
+                "scoring_explanation": "Extremely detailed administrative, welfare, and insurance framework records from the official Karshika Keralam portal, though lacking temporal focus on January 2027 festival performance."
+            },
+            "data_limitations": [
+                "No specific data linking administrative agricultural policies to January 2027 festival commercial outcomes.",
+                "Lack of retail or tourism performance metrics."
+            ],
+            "overall_summary": "Kerala's verified evidence centers on robust agricultural governance frameworks, including base price support schemes, crop insurance policies, calamity relief standards, and digital licensing via KSWIFT. Festival-specific commercial or tourism sentiment for January 2027 is not documented."
+        },
+        {
+            "state": "Karnataka",
+            "business_regions": [],
+            "relevant_websites": [],
+            "cultural_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "Retrieved records focus on administrative guidelines, action plans, and agricultural statistics rather than cultural festival practices.",
+                "supporting_evidence": "KSDA portal documentation.",
+                "source_organisation": "Department of Agriculture, Karnataka",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Verified"
+            },
+            "harvesting_sentiment": {
+                "sentiment": "Neutral",
+                "reason": "Department of Agriculture (KSDA) maintains active guidelines and district action plans for RKVY Crop Diversification (2026-27 guidelines dated 11-05-2026) and National Food Security and Nutrition Mission (Rice, Nutri Cereals, Coarse Cereals, and Sugarcane guidelines dated 13-05-2026).",
+                "supporting_evidence": "2026-27 RKVY and NFSNM district action plan guidelines published May 2026.",
+                "source_organisation": "Department of Agriculture, Karnataka",
+                "source_url": "Not Available",
+                "publication_date": "13-05-2026",
+                "data_year": "2026",
+                "verification_status": "Verified"
+            },
+            "retail_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No retail market sentiment data available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "textile_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No textile sentiment data available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "tourism_sentiment": {
+                "sentiment": "Not Available",
+                "reason": "No tourism metrics available.",
+                "supporting_evidence": "Not Available",
+                "source_organisation": "Not Available",
+                "source_url": "Not Available",
+                "publication_date": "Not Available",
+                "data_year": "Not Available",
+                "verification_status": "Not Available"
+            },
+            "business_sentiment": {
+                "sentiment": "Neutral",
+                "reason": "KSDA operations include structured advisory mechanisms (Raitha Call Center Toll Free No: 1800 425 3553) and institutional agricultural schemes.",
+                "supporting_evidence": "KSDA News and Events / Raitha Call Center listings.",
+                "source_organisation": "Department of Agriculture, Karnataka",
+                "source_url": "Not Available",
+                "publication_date": "25-03-2026",
+                "data_year": "2026",
+                "verification_status": "Verified"
+            },
+            "verified_facts": [
+                {
+                    "claim": "Department of Agriculture, Karnataka, published 2026-27 RKVY Crop Diversification Programme guidelines on 11-05-2026 and NFSNM Rice, Nutri Cereals, Coarse Cereals and Sugarcane guidelines on 13-05-2026.",
+                    "source_organisation": "Department of Agriculture, Karnataka",
+                    "source_url": "Not Available",
+                    "publication_date": "13-05-2026",
+                    "data_year": "2026",
+                    "verification_status": "Verified",
+                    "evidence_summary": "Retrieved official subject files and district action plan downloads for 2026-27.",
+                    "correction_or_limitation": "Guidelines outline structural planning rather than specific festival economic outcomes or retail sales figures."
+                }
+            ],
+            "forecasts": [],
+            "confidence_score": {
+                "source_reliability_score": 35,
+                "data_freshness_score": 20,
+                "independent_source_agreement_score": 0,
+                "evidence_completeness_score": 10,
+                "total_score": 65,
+                "scoring_explanation": "Strong verified policy documentation from the Karnataka Department of Agriculture for the 2026-27 agricultural year, though lacking direct commercial or retail festival metrics."
+            },
+            "data_limitations": [
+                "Absence of quantitative consumer retail turnover or tourism occupancy forecasts for January 2027.",
+                "District action plans provide framework parameters rather than realized harvest quantities."
+            ],
+            "overall_summary": "Karnataka's verified evidence reflects structured agricultural planning, evidenced by the Department of Agriculture's 2026-27 guidelines for crop diversification and food security missions (including sugarcane and coarse cereals). General commercial performance or retail sentiment for Sankranthi 2027 is not documented in the source base."
+        }
+    ],
+    "comparative_analysis": {
+        "strongest_business_opportunities": [],
+        "major_economic_drivers": [
+            "Active agricultural departmental frameworks across Tamil Nadu, Kerala, and Karnataka, providing structured crop guidelines, base pricing, and daily commodity market tracking."
+        ],
+        "regional_differences": [
+            "Tamil Nadu provides granular daily Uzhavar Santhai market pricing across multiple districts, whereas Karnataka and Kerala maintain formal seasonal action plans and welfare/subsidy portals."
+        ],
+        "major_risks": [
+            "Complete absence of verified retail, textile, tourism, and consumer demand metrics or forecasts for January 2027 across all five states, limiting quantitative economic modeling."
+        ],
+        "state_comparison": [
+            {
+                "state": "Tamil Nadu",
+                "market_activity": "Active daily agricultural commodity and Uzhavar Santhai pricing data available as of December 2026."
+            },
+            {
+                "state": "Karnataka",
+                "market_activity": "Structured 2026-27 departmental crop diversification and food security guidelines in place."
+            },
+            {
+                "state": "Kerala",
+                "market_activity": "Operational base price schemes, crop insurance, and KSWIFT trade licensing frameworks."
+            },
+            {
+                "state": "Telangana",
+                "market_activity": "Pesticide regulatory oversight and agricultural department administration."
+            },
+            {
+                "state": "Andhra Pradesh",
+                "market_activity": "Basic agricultural department presence verified without granular seasonal metrics."
+            }
+        ],
+        "overall_conclusion": "While official agricultural departments and marketing boards across Tamil Nadu, Karnataka, and Kerala maintain active administrative, pricing, and planning frameworks as of late 2026, empirical source evidence is insufficient to substantiate specific retail, textile, tourism, or business forecasts for Sankranthi/Pongal in January 2027. Consequently, robust quantitative projections cannot be responsibly established."
+    }
+}

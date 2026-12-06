@@ -1,0 +1,38 @@
+STEP 1: Starting Python program
+STEP 2: ENV path: D:\Prompt_auto\.env
+STEP 3: Checking API key
+ENV file exists: True
+API key loaded: True
+API key length: 53
+SUCCESS: Gemini model configured!
+
+STEP 4: Source material loaded
+Total source records: 22
+Andhra Pradesh : 1 retrieved pages
+Telangana : 2 retrieved pages
+Tamil Nadu : 1 retrieved pages
+Kerala : 9 retrieved pages
+Karnataka : 9 retrieved pages
+
+STEP 5: Source context characters: 54723
+
+Calling Gemini... Attempt 1/3
+SUCCESS: Gemini response received!
+
+STEP 6: Validating Gemini JSON response
+
+========== FINAL RESULT ==========
+JSON syntax: VALID
+Top-level structure: VALID
+State count: 5
+All five required states: PRESENT
+
+States included:
+- Andhra Pradesh
+- Telangana
+- Tamil Nadu
+- Kerala
+- Karnataka
+
+SUCCESS: Report saved successfully!
+Output file: D:\Prompt_auto\Sankranthi_Pongal_2027_Report.json
